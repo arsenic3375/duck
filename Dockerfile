@@ -1,7 +1,7 @@
 # parameters
-ARG REPO_NAME="<duck>"
+ARG REPO_NAME="duck"
 ARG DESCRIPTION="<DESCRIPTION_HERE>"
-ARG MAINTAINER="<arsenic3375> (<denis.v.arsenev@gmail.com>)"
+ARG MAINTAINER="arsenic3375 (denis.v.arsenev@gmail.com)"
 # pick an icon from: https://fontawesome.com/v4.7.0/icons/
 ARG ICON="cube"
 
